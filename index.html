@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Veysel Adaga's personal 2026 archive: family memories, real-world AI systems, open-source projects, and the lessons they left behind.">
+  <meta name="theme-color" content="#17211c">
+  <meta property="og:title" content="Proof & Memory — My 2026 Archive">
+  <meta property="og:description" content="A year of building technology that preserves time, privacy, memory, and proof.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./assets/archive-cover.png">
+  <title>Proof & Memory — My 2026 Archive</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#archive">Skip to the archive</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Proof and Memory, back to top"><span>P&M</span> Proof & Memory</a>
+    <nav aria-label="Main navigation">
+      <a href="#archive">Archive</a>
+      <a href="#patterns">Patterns</a>
+      <a href="#letter">2027 letter</a>
+    </nav>
+    <span class="edition">Luxembourg · 2026</span>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-kicker"><span class="pulse" aria-hidden="true"></span> A personal year in review · built 31 Dec 2026</div>
+      <h1 id="hero-title">A year of making<br><em>things that remain.</em></h1>
+      <div class="hero-bottom">
+        <p class="hero-intro">I’m Veysel. This is my 2026, told through the family voices I tried to preserve, the real businesses I connected to AI, and the proof I learned to keep.</p>
+        <a class="round-link" href="#archive" aria-label="Explore seventeen archive moments"><span>Explore<br>the year</span><span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-stamp" aria-hidden="true">2026<br><small>ARCHIVE № 01</small></div>
+    </section>
+
+    <section class="metrics" aria-label="Public 2026 snapshot">
+      <div id="metrics" class="metric-grid"></div>
+      <p class="metrics-note">Public snapshot, not vanity analytics. Counts were read from GitHub, DEV and the Apify inventory on 31 December 2026.</p>
+    </section>
+
+    <section class="archive-section" id="archive" aria-labelledby="archive-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / The archive</p><h2 id="archive-title">Seventeen moments.<br>Six months of momentum.</h2></div>
+        <p>Filter by the kind of work, or search for a lesson. Every card links to a public project, article, or live product.</p>
+      </div>
+      <div class="archive-toolbar">
+        <div id="filters" class="filters" role="group" aria-label="Filter archive by category"></div>
+        <label class="search-label"><span class="sr-only">Search the archive</span><input id="search" type="search" placeholder="Search a project or lesson…" autocomplete="off"><span aria-hidden="true">⌕</span></label>
+      </div>
+      <div class="archive-status" aria-live="polite"><span id="result-count"></span><button id="reset" type="button" hidden>Reset filters</button></div>
+      <div id="timeline" class="timeline"></div>
+      <div id="empty" class="empty-state" hidden><p>No moment matches that search.</p><button type="button" id="empty-reset">Show the full archive</button></div>
+    </section>
+
+    <section class="patterns" id="patterns" aria-labelledby="patterns-title">
+      <div class="section-heading light">
+        <div><p class="eyebrow">02 / What the year taught me</p><h2 id="patterns-title">The pattern beneath<br>the projects.</h2></div>
+        <p>The archive looks varied—hotels, birds, voice memos, agent traces. The design principles turned out to be remarkably consistent.</p>
+      </div>
+      <div class="principles">
+        <article><span>01</span><h3>Local when it matters.</h3><p>Family recordings, outdoor identification and reading experiences do not need to surrender private data to be useful.</p></article>
+        <article><span>02</span><h3>Live when it matters.</h3><p>Hotel rooms and caller languages are not sandbox problems. Production evidence deserves more weight than a polished scenario.</p></article>
+        <article><span>03</span><h3>Proof over theatre.</h3><p>Tests, source links, traces and explicit limitations make an AI system easier to trust—and easier to repair.</p></article>
+      </div>
+      <div class="month-chart-wrap">
+        <div><p class="eyebrow">Archive density</p><h3>When the moments happened</h3></div>
+        <div id="month-chart" class="month-chart" role="img" aria-label="Archive entries by month"></div>
+      </div>
+    </section>
+
+    <section class="letter" id="letter" aria-labelledby="letter-title">
+      <p class="eyebrow">03 / A note to my future self</p>
+      <div class="letter-grid">
+        <h2 id="letter-title">In 2027,<br>go deeper.</h2>
+        <div class="letter-copy">
+          <p>Dear future me,</p>
+          <p>Keep the range, but lose the rush to start the next thing before the last one is properly maintained. Turn the strongest systems into quieter, more reliable products. Make the evidence easy to find. Leave room for family, unplanned walks, and work that cannot be measured in repositories.</p>
+          <p>Build fewer promises. Keep more receipts.</p>
+          <p class="signature">Veysel <span>· Luxembourg, 31 December 2026</span></p>
+        </div>
+      </div>
+      <div class="capsule"><span>TIME CAPSULE</span><p>If you remember one thing: the family archives and the production systems belong in the same story. Both were about preserving something that mattered.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>Proof & Memory</strong><p>A personal archive by Veysel Artur Rodrigues Adaga.</p></div>
+    <div class="footer-links"><a href="https://github.com/jeffreyturov-dev/2026-archive">Source code</a><a href="https://dev.to/jeffreyturov">DEV profile</a><a href="https://adagasolutions.lu">Adaga Solutions</a></div>
+    <p class="colophon">Curated, static, and tracker-free.<br>Your filters never leave this page.</p>
+  </footer>
+  <noscript><p class="noscript">This archive needs JavaScript for filtering. The full data and public source links are available in the repository’s data.js file.</p></noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
