@@ -46,7 +46,7 @@ That sentence now sits at the center of the archive.
 The archive opens with four public metrics, measured on **31 December 2026**:
 
 - **17** new public, non-fork GitHub repositories created in 2026, including this archive
-- **27** DEV articles published in 2026 through my author account, including organization posts
+- **27** DEV articles published in 2026 before the two New Year submissions, including organization posts
 - **20** public Apify Actors in my authenticated inventory, all using `PAY_PER_EVENT`
 - **6** languages in the production Yasha Voice router
 

@@ -5,7 +5,7 @@ export const archive = {
   snapshotDate: '2026-12-31',
   metrics: [
     { value: 17, label: 'new public, non-fork repositories', source: 'https://github.com/jeffreyturov-dev?tab=repositories' },
-    { value: 27, label: 'DEV articles published in 2026', source: 'https://dev.to/jeffreyturov' },
+    { value: 27, label: 'DEV articles before the New Year submissions', source: 'https://dev.to/jeffreyturov' },
     { value: 20, label: 'public Apify Actors, all pay-per-event', source: 'https://apify.com/travelmonitorlab' },
     { value: 6, label: 'languages in the Yasha Voice router', source: 'https://yashahotel.com/agent/' },
   ],
