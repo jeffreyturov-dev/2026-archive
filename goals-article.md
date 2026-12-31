@@ -1,6 +1,6 @@
 ---
-title: "My 2027 Commitment: Go Deeper, Keep the Human Part"
-description: "My goals for 2027: maintain what I build, contribute with evidence, keep learning in public, and protect the family time that gives the work meaning."
+title: My 2027 Commitment: Go Deeper, Keep the Human Part
+description: My goals for 2027: maintain what I build, contribute with evidence, keep learning in public, and protect the family time that gives the work meaning.
 tags: devchallenge,newyearchallenge,goals,productivity
 cover_image: https://jeffreyturov-dev.github.io/2026-archive/assets/archive-cover.png
 ---

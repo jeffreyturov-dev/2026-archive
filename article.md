@@ -1,6 +1,6 @@
 ---
-title: "Proof & Memory: My Interactive 2026 Archive"
-description: "Seventeen real moments from my 2026—family voices, production AI, open source, and the lessons worth carrying into 2027."
+title: Proof & Memory: My Interactive 2026 Archive
+description: Seventeen real moments from my 2026—family voices, production AI, open source, and the lessons worth carrying into 2027.
 tags: devchallenge,newyearchallenge,showdev,javascript
 cover_image: https://jeffreyturov-dev.github.io/2026-archive/assets/archive-cover.png
 ---
