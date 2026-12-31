@@ -43,7 +43,7 @@ No `npm install` is needed.
 
 The headline metrics are a dated public snapshot, not a claim of real-time analytics:
 
-- **16 new public, non-fork repositories created in 2026:** GitHub REST API, public repositories for `jeffreyturov-dev`, filtered by `created_at` and `fork == false` on 31 December 2026.
+- **17 new public, non-fork repositories created in 2026:** GitHub REST API, public repositories for `jeffreyturov-dev`, filtered by `created_at` and `fork == false` on 31 December 2026, including this archive.
 - **27 DEV articles published in 2026:** DEV public articles API for `jeffreyturov`, filtered by `published_at` on 31 December 2026. This includes posts published under organizations through the same author account.
 - **20 public Apify Actors:** authenticated private inventory of the owner's Apify account on 31 December 2026; all 20 public Actors reported `PAY_PER_EVENT`. Two private Actors were excluded.
 - **6 Yasha Voice languages:** the production multilingual router documented in the project portfolio: French, English, German, Spanish, Portuguese, and Turkish.
