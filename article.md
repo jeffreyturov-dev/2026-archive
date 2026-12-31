@@ -5,6 +5,8 @@ tags: devchallenge,newyearchallenge,showdev,javascript
 cover_image: https://jeffreyturov-dev.github.io/2026-archive/assets/archive-cover.png
 ---
 
+*This is a submission for the [DEV New Year Challenge: Build Your 2026 Archive](https://dev.to/challenges/new-year-2026-12-30)*
+
 I ended 2026 with a strange collection of work: my father’s stories, my mother-in-law’s recipes, offline bird identification for my kids, a hotel voice receptionist, agent traces, biometric reading, MCP recovery runbooks, and a growing set of public APIs.
 
 A repository list did not explain why those things belonged in the same year. So I built an archive instead.

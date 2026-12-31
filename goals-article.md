@@ -5,6 +5,8 @@ tags: devchallenge,newyearchallenge,goals,productivity
 cover_image: https://jeffreyturov-dev.github.io/2026-archive/assets/archive-cover.png
 ---
 
+*This is a submission for the [DEV New Year Challenge: Write About Your Goals for 2027](https://dev.to/challenges/new-year-2026-12-30)*
+
 In 2026, I built across family archives, offline AI, hospitality, voice, developer tools, MCP, and agent infrastructure. I learned a lot from that range. I also learned its cost: the next exciting project can arrive before the previous one has received enough maintenance, documentation, or quiet real-world use.
 
 For 2027, my guiding phrase is simple:
